@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <model xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opengroup.org/xsd/archimate/3.0/ http://www.opengroup.org/xsd/archimate/3.1/archimate3_Diagram.xsd" identifier="id-3effb5c0c1aa439fb5be7a250632d345">
-  <name>Warehouse — As-Is</name>
+  <name>Warehouse As-Is</name>
   <elements>
     <element identifier="id-d9f6547ec69c44298e53bb8291170645" xsi:type="BusinessProcess">
       <name>1. Принять товар</name>
@@ -144,12 +144,15 @@
     <element identifier="id-c46c422bbcfb4ac6b83bac8fe4cf85aa" xsi:type="ApplicationFunction">
       <name>Учёт инвентаризации</name>
     </element>
+    <element identifier="id-0eedac7c4ea55f5fbbc0a6c463bfc46f" xsi:type="ApplicationService">
+      <name>Интеграция приложений</name>
+    </element>
     <element identifier="id-ab524342b62b4ad3a912819863715d24" xsi:type="Artifact">
       <name>Резервные копии</name>
     </element>
     <element identifier="id-a1d965e057524f7faf9a533730520488" xsi:type="Node">
       <name>BACKUP-01
-Резервное копирование</name>
+Сервер резервного копирования</name>
     </element>
     <element identifier="id-e31edfe7cafa4dd68976f85eaeb9443d" xsi:type="TechnologyProcess">
       <name>Резервное копирование</name>
@@ -159,7 +162,7 @@
     </element>
     <element identifier="id-55f8b135fdbe4ad7bbf5a79eeb35ea47" xsi:type="Node">
       <name>DB-01
-Корпоративная БД</name>
+Сервер корпоративной БД</name>
     </element>
     <element identifier="id-6957bbb4ac224c0c83fc5f2e465d17b5" xsi:type="Node">
       <name>APP-01
@@ -185,7 +188,7 @@
     </element>
     <element identifier="id-dd62004bb9e042f8b50fdf6ee2684cd2" xsi:type="Node">
       <name>APP-06
-Сервер интеграции</name>
+Сервер Integration Platform</name>
     </element>
     <element identifier="id-8471b1444eb44693b6cf13068c66b376" xsi:type="Artifact">
       <name>Конфигурации серверов</name>
@@ -213,14 +216,11 @@
     <relationship identifier="id-35abf50fc15f48f1ad7d7e6f8bb9518b" source="id-36883be8f1c7481ebfc2b3b6b8df6734" target="id-b1f115a6b16c4826a7de00d6defecfda" xsi:type="Association" />
     <relationship identifier="id-632384eb99ad4e1bbe2b14219a125be0" source="id-b1f115a6b16c4826a7de00d6defecfda" target="id-6533b3ec237c401dbfc8f6c404332d8a" xsi:type="Association" />
     <relationship identifier="id-bc3cdfc545a64ccea5a5c9baa38027ea" source="id-b1f115a6b16c4826a7de00d6defecfda" target="id-6957bbb4ac224c0c83fc5f2e465d17b5" xsi:type="Association" />
-    <relationship identifier="id-8ab42c827eff47be987edb76f3a01e02" source="id-8f1f04aca9ba4f749c65e0498f32eb40" target="id-6533b3ec237c401dbfc8f6c404332d8a" xsi:type="Association" />
-    <relationship identifier="id-9012977e814542d8b5c23f4e6156854c" source="id-cdf9028aa8704ce28cf7199f9e9097cf" target="id-6957bbb4ac224c0c83fc5f2e465d17b5" xsi:type="Association" />
     <relationship identifier="id-0e188bbceaa547f89145e330e49088c8" source="id-55f8b135fdbe4ad7bbf5a79eeb35ea47" target="id-6533b3ec237c401dbfc8f6c404332d8a" xsi:type="Association" />
     <relationship identifier="id-572b5383753245abbdd3f52fb5a9e4e4" source="id-6957bbb4ac224c0c83fc5f2e465d17b5" target="id-55f8b135fdbe4ad7bbf5a79eeb35ea47" xsi:type="Association" />
     <relationship identifier="id-22e95a705be04082bec0a2678624f5ab" source="id-a1d965e057524f7faf9a533730520488" target="id-e31edfe7cafa4dd68976f85eaeb9443d" xsi:type="Assignment" />
     <relationship identifier="id-d3e3e1c4d8fb48eba6e5d6205b9ca594" source="id-e31edfe7cafa4dd68976f85eaeb9443d" target="id-ab524342b62b4ad3a912819863715d24" xsi:type="Access" accessType="Write" />
     <relationship identifier="id-c8af8b2ffab7479ea50f87ffe9efd99d" source="id-55f8b135fdbe4ad7bbf5a79eeb35ea47" target="id-e31edfe7cafa4dd68976f85eaeb9443d" xsi:type="Association" />
-    <relationship identifier="id-5e03f431571b4962a66eef4fbd6e42bd" source="id-ff2330a05d4742019521a368190c1651" target="id-a1d965e057524f7faf9a533730520488" xsi:type="Association" />
     <relationship identifier="id-c6674581f56747d9929840a7a1fe6f96" source="id-6533b3ec237c401dbfc8f6c404332d8a" target="id-3cfd44e34ef44c73a2b2fb78be3e83cc" xsi:type="Association" />
     <relationship identifier="id-9576d8a54a7044bea91a111d73ea7b23" source="id-e503ad5e2b994fae9fa76f047e62df0f" target="id-d9f6547ec69c44298e53bb8291170645" xsi:type="Triggering" />
     <relationship identifier="id-5fb1970a5b2b48798fda7f8390405419" source="id-d9f6547ec69c44298e53bb8291170645" target="id-a3015767f81049649cc1b8cd0fc24373" xsi:type="Triggering" />
@@ -270,7 +270,6 @@
     <relationship identifier="id-9ea8a37873e444419cad01d94615f6ec" source="id-3de2eb495c1d4ea2b6bb8a52c77e2e6a" target="id-9b3701af18454b99aa2d13c074109257" xsi:type="Composition" />
     <relationship identifier="id-eaf8d9a3f2824b1394652bfde8812f27" source="id-3de2eb495c1d4ea2b6bb8a52c77e2e6a" target="id-daee599fc8134b9498ebb3ccbf3bc0e8" xsi:type="Composition" />
     <relationship identifier="id-0c0a5828b05646008212c9cef72a5f18" source="id-b1f115a6b16c4826a7de00d6defecfda" target="id-dd62004bb9e042f8b50fdf6ee2684cd2" xsi:type="Association" />
-    <relationship identifier="id-86e291c728894d538501ca5f0defbcff" source="id-772de9e352204b6b85fb00e91f0ce25d" target="id-dd62004bb9e042f8b50fdf6ee2684cd2" xsi:type="Association" />
     <relationship identifier="id-d0355fe512c248028dfa848c459ef811" source="id-e31edfe7cafa4dd68976f85eaeb9443d" target="id-8471b1444eb44693b6cf13068c66b376" xsi:type="Access" accessType="Read" />
     <relationship identifier="id-8967a17c082f496c99b591068ee2678b" source="id-6957bbb4ac224c0c83fc5f2e465d17b5" target="id-3cfd44e34ef44c73a2b2fb78be3e83cc" xsi:type="Association" />
     <relationship identifier="id-965a301e8cf74393b68cf54f12c5d40d" source="id-55f8b135fdbe4ad7bbf5a79eeb35ea47" target="id-3cfd44e34ef44c73a2b2fb78be3e83cc" xsi:type="Association" />
@@ -284,6 +283,12 @@
     <relationship identifier="id-80638901ab754ea9abc168e00889628f" source="id-cdf9028aa8704ce28cf7199f9e9097cf" target="id-c96727008a404fda9cf8f73147de449b" xsi:type="Access" accessType="Access" />
     <relationship identifier="id-f9f156d043dd46e4a8b3a080eb1846c9" source="id-8f1f04aca9ba4f749c65e0498f32eb40" target="id-7f6362f4330f4f4cbb9e7d616701a03b" xsi:type="Access" accessType="Access" />
     <relationship identifier="id-11a2cbc3195543268f2283554df988b8" source="id-8f1f04aca9ba4f749c65e0498f32eb40" target="id-c96727008a404fda9cf8f73147de449b" xsi:type="Access" accessType="Access" />
+    <relationship identifier="id-2a885f1dbbaf5ac39ec828c1f905128a" source="id-6533b3ec237c401dbfc8f6c404332d8a" target="id-8f1f04aca9ba4f749c65e0498f32eb40" xsi:type="Serving" />
+    <relationship identifier="id-76091acc371a5aee8010d40fbe74dc58" source="id-6957bbb4ac224c0c83fc5f2e465d17b5" target="id-cdf9028aa8704ce28cf7199f9e9097cf" xsi:type="Serving" />
+    <relationship identifier="id-835f012a8ce955549c9ebbdd830d9985" source="id-dd62004bb9e042f8b50fdf6ee2684cd2" target="id-772de9e352204b6b85fb00e91f0ce25d" xsi:type="Serving" />
+    <relationship identifier="id-4106e0632aa75cca89375cbcabb7e84c" source="id-ff2330a05d4742019521a368190c1651" target="id-e31edfe7cafa4dd68976f85eaeb9443d" xsi:type="Association" />
+    <relationship identifier="id-4d26973db595599a8377e51fea1a8ea0" source="id-772de9e352204b6b85fb00e91f0ce25d" target="id-0eedac7c4ea55f5fbbc0a6c463bfc46f" xsi:type="Realization" />
+    <relationship identifier="id-1b452075da3a5b349e78c252d3646090" source="id-0eedac7c4ea55f5fbbc0a6c463bfc46f" target="id-cdf9028aa8704ce28cf7199f9e9097cf" xsi:type="Serving" />
   </relationships>
   <organizations>
     <item>
@@ -332,6 +337,7 @@
       <item identifierRef="id-8f1f04aca9ba4f749c65e0498f32eb40" />
       <item identifierRef="id-772de9e352204b6b85fb00e91f0ce25d" />
       <item identifierRef="id-c46c422bbcfb4ac6b83bac8fe4cf85aa" />
+      <item identifierRef="id-0eedac7c4ea55f5fbbc0a6c463bfc46f" />
     </item>
     <item>
       <label>Technology &amp; Physical</label>
@@ -368,14 +374,11 @@
       <item identifierRef="id-35abf50fc15f48f1ad7d7e6f8bb9518b" />
       <item identifierRef="id-632384eb99ad4e1bbe2b14219a125be0" />
       <item identifierRef="id-bc3cdfc545a64ccea5a5c9baa38027ea" />
-      <item identifierRef="id-8ab42c827eff47be987edb76f3a01e02" />
-      <item identifierRef="id-9012977e814542d8b5c23f4e6156854c" />
       <item identifierRef="id-0e188bbceaa547f89145e330e49088c8" />
       <item identifierRef="id-572b5383753245abbdd3f52fb5a9e4e4" />
       <item identifierRef="id-22e95a705be04082bec0a2678624f5ab" />
       <item identifierRef="id-d3e3e1c4d8fb48eba6e5d6205b9ca594" />
       <item identifierRef="id-c8af8b2ffab7479ea50f87ffe9efd99d" />
-      <item identifierRef="id-5e03f431571b4962a66eef4fbd6e42bd" />
       <item identifierRef="id-c6674581f56747d9929840a7a1fe6f96" />
       <item identifierRef="id-9576d8a54a7044bea91a111d73ea7b23" />
       <item identifierRef="id-5fb1970a5b2b48798fda7f8390405419" />
@@ -425,7 +428,6 @@
       <item identifierRef="id-9ea8a37873e444419cad01d94615f6ec" />
       <item identifierRef="id-eaf8d9a3f2824b1394652bfde8812f27" />
       <item identifierRef="id-0c0a5828b05646008212c9cef72a5f18" />
-      <item identifierRef="id-86e291c728894d538501ca5f0defbcff" />
       <item identifierRef="id-d0355fe512c248028dfa848c459ef811" />
       <item identifierRef="id-8967a17c082f496c99b591068ee2678b" />
       <item identifierRef="id-965a301e8cf74393b68cf54f12c5d40d" />
@@ -439,6 +441,12 @@
       <item identifierRef="id-80638901ab754ea9abc168e00889628f" />
       <item identifierRef="id-f9f156d043dd46e4a8b3a080eb1846c9" />
       <item identifierRef="id-11a2cbc3195543268f2283554df988b8" />
+      <item identifierRef="id-2a885f1dbbaf5ac39ec828c1f905128a" />
+      <item identifierRef="id-76091acc371a5aee8010d40fbe74dc58" />
+      <item identifierRef="id-835f012a8ce955549c9ebbdd830d9985" />
+      <item identifierRef="id-4106e0632aa75cca89375cbcabb7e84c" />
+      <item identifierRef="id-4d26973db595599a8377e51fea1a8ea0" />
+      <item identifierRef="id-1b452075da3a5b349e78c252d3646090" />
     </item>
     <item>
       <label>Views</label>
@@ -835,6 +843,15 @@
             </font>
           </style>
         </node>
+        <node identifier="id-9f5197dd97bf5b789dc1ece40853349f" elementRef="id-0eedac7c4ea55f5fbbc0a6c463bfc46f" xsi:type="Element" x="110" y="1100" w="240" h="70">
+          <style>
+            <fillColor r="181" g="234" b="255" a="100" />
+            <lineColor r="38" g="50" b="58" a="100" />
+            <font name="Arial" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+        </node>
         <connection identifier="id-81fb967333334f729ede4eb52239ae8b" relationshipRef="id-e4a95d4d19524605bc9d714f0eb57f39" xsi:type="Relationship" source="id-ade487e18d624660984ddf5d51aaf0d1" target="id-2d9512c42ca2436dbcaa5c01fb3e6e04">
           <style lineWidth="2">
             <lineColor r="64" g="73" b="79" />
@@ -952,18 +969,6 @@
           <bendpoint x="1190" y="1296" />
           <bendpoint x="920" y="1296" />
         </connection>
-        <connection identifier="id-369814011c264ac0b104404af3aabd14" relationshipRef="id-9012977e814542d8b5c23f4e6156854c" xsi:type="Relationship" source="id-f4d341b94b454d45a4cf804407a79646" target="id-3a381f09f5a64736aed44605c23bc8c3">
-          <style lineWidth="2">
-            <lineColor r="100" g="118" b="128" />
-            <font name="Segoe UI" size="9">
-              <color r="0" g="0" b="0" />
-            </font>
-          </style>
-          <bendpoint x="1320" y="1340" />
-          <bendpoint x="1320" y="1395" />
-          <bendpoint x="1275" y="1395" />
-          <bendpoint x="1275" y="1800" />
-        </connection>
         <connection identifier="id-f7335c9e94204eab8ba874b8a79de7e5" relationshipRef="id-80638901ab754ea9abc168e00889628f" xsi:type="Relationship" source="id-f4d341b94b454d45a4cf804407a79646" target="id-5284659d7e4946f89887e6ec6e4f421d">
           <style lineWidth="2">
             <lineColor r="100" g="118" b="128" />
@@ -1031,10 +1036,12 @@
               <color r="0" g="0" b="0" />
             </font>
           </style>
-          <bendpoint x="706" y="1220" />
-          <bendpoint x="706" y="1105" />
-          <bendpoint x="230" y="1105" />
-          <bendpoint x="230" y="1070" />
+          <bendpoint x="706" y="1222" />
+          <bendpoint x="706" y="1115" />
+          <bendpoint x="370" y="1115" />
+          <bendpoint x="370" y="1090" />
+          <bendpoint x="326" y="1090" />
+          <bendpoint x="326" y="1068" />
         </connection>
         <connection identifier="id-f60b6375ca904702b6729f980b3dcc95" relationshipRef="id-4984f377992d4184b3a109b2eb1806e3" xsi:type="Relationship" source="id-b73eebef891b44b19276ff7b28d5b169" target="id-2c5b6ddc827545b28d2aa445e976a6ee">
           <style lineWidth="2">
@@ -1057,18 +1064,6 @@
           </style>
           <bendpoint x="920" y="1264" />
           <bendpoint x="1190" y="1264" />
-        </connection>
-        <connection identifier="id-b23640081aba4504a12cb74ae879eaa9" relationshipRef="id-8ab42c827eff47be987edb76f3a01e02" xsi:type="Relationship" source="id-b73eebef891b44b19276ff7b28d5b169" target="id-781e0e544a434927b21c9e8e94da8bb3">
-          <style lineWidth="2">
-            <lineColor r="100" g="118" b="128" />
-            <font name="Segoe UI" size="9">
-              <color r="0" g="0" b="0" />
-            </font>
-          </style>
-          <bendpoint x="790" y="1340" />
-          <bendpoint x="790" y="1380" />
-          <bendpoint x="515" y="1380" />
-          <bendpoint x="515" y="1800" />
         </connection>
         <connection identifier="id-630ac60405614319b4b3c06eb4627bcb" relationshipRef="id-11a2cbc3195543268f2283554df988b8" xsi:type="Relationship" source="id-b73eebef891b44b19276ff7b28d5b169" target="id-5284659d7e4946f89887e6ec6e4f421d">
           <style lineWidth="2">
@@ -1095,18 +1090,16 @@
           <bendpoint x="1240" y="1120" />
           <bendpoint x="1240" y="1122" />
         </connection>
-        <connection identifier="id-c91f9c2c0ab44975a58e00708da19c07" relationshipRef="id-86e291c728894d538501ca5f0defbcff" xsi:type="Relationship" source="id-7048213a6e014f5a8402cb43666d8fed" target="id-7938d9d7a8fc40ea814fcb9f2712c213">
-          <style lineWidth="2">
+        <connection identifier="id-7089549e676858c7a47d4b4c11050f0c" relationshipRef="id-4d26973db595599a8377e51fea1a8ea0" xsi:type="Relationship" source="id-7048213a6e014f5a8402cb43666d8fed" target="id-9f5197dd97bf5b789dc1ece40853349f">
+          <style>
             <lineColor r="100" g="118" b="128" />
-            <font name="Segoe UI" size="9">
+            <font name="Arial" size="12">
               <color r="0" g="0" b="0" />
             </font>
           </style>
-          <bendpoint x="540" y="1340" />
-          <bendpoint x="540" y="1350" />
-          <bendpoint x="1000" y="1350" />
-          <bendpoint x="1000" y="1680" />
-          <bendpoint x="1000" y="1680" />
+          <bendpoint x="422" y="1280" />
+          <bendpoint x="368" y="1280" />
+          <bendpoint x="368" y="1135" />
         </connection>
         <connection identifier="id-fd55c9a03c8b4a97807cf618717c1f0e" relationshipRef="id-f91052e3532343adb8cb14e4a05474be" xsi:type="Relationship" source="id-aa6aa1e9dd5c44be8d57b8662cd2e457" target="id-4c9c0388d35348b7be91296effef906d">
           <style lineWidth="2">
@@ -1233,6 +1226,18 @@
           <bendpoint x="700" y="1860" />
           <bendpoint x="740" y="1860" />
         </connection>
+        <connection identifier="id-b23640081aba4504a12cb74ae879eaa9" relationshipRef="id-2a885f1dbbaf5ac39ec828c1f905128a" xsi:type="Relationship" source="id-781e0e544a434927b21c9e8e94da8bb3" target="id-b73eebef891b44b19276ff7b28d5b169">
+          <style lineWidth="2">
+            <lineColor r="100" g="118" b="128" />
+            <font name="Segoe UI" size="9">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="515" y="1800" />
+          <bendpoint x="515" y="1380" />
+          <bendpoint x="790" y="1380" />
+          <bendpoint x="790" y="1340" />
+        </connection>
         <connection identifier="id-ca7f7befbddf46309df04d1cf0feee99" relationshipRef="id-572b5383753245abbdd3f52fb5a9e4e4" xsi:type="Relationship" source="id-3a381f09f5a64736aed44605c23bc8c3" target="id-5b9c1930e89c4911abf84cd8c1646088">
           <style lineWidth="2">
             <lineColor r="100" g="118" b="128" />
@@ -1254,6 +1259,18 @@
           <bendpoint x="1090" y="1860" />
           <bendpoint x="1000" y="1860" />
         </connection>
+        <connection identifier="id-369814011c264ac0b104404af3aabd14" relationshipRef="id-76091acc371a5aee8010d40fbe74dc58" xsi:type="Relationship" source="id-3a381f09f5a64736aed44605c23bc8c3" target="id-f4d341b94b454d45a4cf804407a79646">
+          <style lineWidth="2">
+            <lineColor r="100" g="118" b="128" />
+            <font name="Segoe UI" size="9">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="1275" y="1800" />
+          <bendpoint x="1275" y="1395" />
+          <bendpoint x="1320" y="1395" />
+          <bendpoint x="1320" y="1340" />
+        </connection>
         <connection identifier="id-2d49a2751d304c94879da61c9c3cb570" relationshipRef="id-1b1256e60e514fc996c12abaec2dfe9f" xsi:type="Relationship" source="id-7938d9d7a8fc40ea814fcb9f2712c213" target="id-3ea2dc8b87f34829bea688a33f837944">
           <style lineWidth="2">
             <lineColor r="100" g="118" b="128" />
@@ -1263,6 +1280,18 @@
           </style>
           <bendpoint x="870" y="1740" />
           <bendpoint x="870" y="1800" />
+        </connection>
+        <connection identifier="id-c91f9c2c0ab44975a58e00708da19c07" relationshipRef="id-835f012a8ce955549c9ebbdd830d9985" xsi:type="Relationship" source="id-7938d9d7a8fc40ea814fcb9f2712c213" target="id-7048213a6e014f5a8402cb43666d8fed">
+          <style lineWidth="2">
+            <lineColor r="100" g="118" b="128" />
+            <font name="Segoe UI" size="9">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="540" y="1680" />
+          <bendpoint x="540" y="1356" />
+          <bendpoint x="540" y="1350" />
+          <bendpoint x="540" y="1340" />
         </connection>
         <connection identifier="id-a8b82e5225d94e6588761000e20b6936" relationshipRef="id-0e188bbceaa547f89145e330e49088c8" xsi:type="Relationship" source="id-5b9c1930e89c4911abf84cd8c1646088" target="id-781e0e544a434927b21c9e8e94da8bb3">
           <style lineWidth="2">
@@ -1295,15 +1324,17 @@
           <bendpoint x="870" y="1980" />
           <bendpoint x="870" y="1920" />
         </connection>
-        <connection identifier="id-e0d39f14f1ed4fa58da1539a40cc105b" relationshipRef="id-5e03f431571b4962a66eef4fbd6e42bd" xsi:type="Relationship" source="id-6ccb5813a7764a25a6a3b7cbf6003c2d" target="id-aa8f83653686470ea2043ecda1c11ebf">
+        <connection identifier="id-e0d39f14f1ed4fa58da1539a40cc105b" relationshipRef="id-4106e0632aa75cca89375cbcabb7e84c" xsi:type="Relationship" source="id-6ccb5813a7764a25a6a3b7cbf6003c2d" target="id-7c090b98c1d94325a2ef447d0764470c">
           <style lineWidth="2">
             <lineColor r="100" g="118" b="128" />
             <font name="Segoe UI" size="9">
               <color r="0" g="0" b="0" />
             </font>
           </style>
-          <bendpoint x="1220" y="2360" />
-          <bendpoint x="1220" y="2300" />
+          <bendpoint x="1220" y="2362" />
+          <bendpoint x="1220" y="2298" />
+          <bendpoint x="998" y="2298" />
+          <bendpoint x="998" y="2240" />
         </connection>
         <connection identifier="id-4eca04ea59044eb0a8de490c35d17540" relationshipRef="id-22e95a705be04082bec0a2678624f5ab" xsi:type="Relationship" source="id-aa8f83653686470ea2043ecda1c11ebf" target="id-7c090b98c1d94325a2ef447d0764470c">
           <style lineWidth="2">
@@ -1334,6 +1365,18 @@
           </style>
           <bendpoint x="740" y="2240" />
           <bendpoint x="700" y="2240" />
+        </connection>
+        <connection identifier="id-dc19fb275fa45a2eba54857f7cc19f6c" relationshipRef="id-1b452075da3a5b349e78c252d3646090" xsi:type="Relationship" source="id-9f5197dd97bf5b789dc1ece40853349f" target="id-f4d341b94b454d45a4cf804407a79646">
+          <style lineWidth="2">
+            <lineColor r="100" g="118" b="128" />
+            <font name="Arial" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="84" y="1128" />
+          <bendpoint x="84" y="1332" />
+          <bendpoint x="1452" y="1332" />
+          <bendpoint x="1452" y="1284" />
         </connection>
       </view>
       <view identifier="id-24098bf4ff57497aa1f81982609a8abf" xsi:type="Diagram">
@@ -1731,6 +1774,15 @@
             </font>
           </style>
         </node>
+        <node identifier="id-ec4a83f52f88585891678ecd39d945b9" elementRef="id-0eedac7c4ea55f5fbbc0a6c463bfc46f" xsi:type="Element" x="110" y="1100" w="240" h="70">
+          <style>
+            <fillColor r="181" g="234" b="255" a="100" />
+            <lineColor r="38" g="50" b="58" a="100" />
+            <font name="Arial" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+        </node>
         <connection identifier="id-1f3bfe3bf76b4fe1a8e8073b3b1d5dc8" relationshipRef="id-69b20957cec3430ea207ece6e62004d9" xsi:type="Relationship" source="id-9c45609bde46495584e4662b5111883e" target="id-93f9c4435b644b2290e4da8b7d20520e">
           <style lineWidth="2">
             <lineColor r="64" g="73" b="79" />
@@ -1859,18 +1911,6 @@
           <bendpoint x="1190" y="1296" />
           <bendpoint x="920" y="1296" />
         </connection>
-        <connection identifier="id-d5596174203245708093daaa07316f61" relationshipRef="id-9012977e814542d8b5c23f4e6156854c" xsi:type="Relationship" source="id-0d7580d0c6a3420c930328605a7306f1" target="id-60fd291e0979444795b4115a9adb1ba9">
-          <style lineWidth="2">
-            <lineColor r="100" g="118" b="128" />
-            <font name="Segoe UI" size="9">
-              <color r="0" g="0" b="0" />
-            </font>
-          </style>
-          <bendpoint x="1320" y="1340" />
-          <bendpoint x="1320" y="1395" />
-          <bendpoint x="1275" y="1395" />
-          <bendpoint x="1275" y="1800" />
-        </connection>
         <connection identifier="id-5ab92417f9754dc780ab070da874a66b" relationshipRef="id-80638901ab754ea9abc168e00889628f" xsi:type="Relationship" source="id-0d7580d0c6a3420c930328605a7306f1" target="id-c531cc0327c747fd846e0ff1d622d86d">
           <style lineWidth="2">
             <lineColor r="100" g="118" b="128" />
@@ -1938,10 +1978,12 @@
               <color r="0" g="0" b="0" />
             </font>
           </style>
-          <bendpoint x="706" y="1220" />
-          <bendpoint x="706" y="1105" />
-          <bendpoint x="230" y="1105" />
-          <bendpoint x="230" y="1070" />
+          <bendpoint x="706" y="1222" />
+          <bendpoint x="706" y="1115" />
+          <bendpoint x="370" y="1115" />
+          <bendpoint x="370" y="1090" />
+          <bendpoint x="326" y="1090" />
+          <bendpoint x="326" y="1068" />
         </connection>
         <connection identifier="id-ee2cda5bb60c4c329f9f911ed4e95ae5" relationshipRef="id-4984f377992d4184b3a109b2eb1806e3" xsi:type="Relationship" source="id-97e795c5a69d4f408deef64d3af6d0e0" target="id-b2e4012b9b5f49779cda9313962279ee">
           <style lineWidth="2">
@@ -1964,18 +2006,6 @@
           </style>
           <bendpoint x="920" y="1264" />
           <bendpoint x="1190" y="1264" />
-        </connection>
-        <connection identifier="id-48241b747d324d9fa2513939eb2a6133" relationshipRef="id-8ab42c827eff47be987edb76f3a01e02" xsi:type="Relationship" source="id-97e795c5a69d4f408deef64d3af6d0e0" target="id-7b195bbac4ec4228bc77c0f360a755f1">
-          <style lineWidth="2">
-            <lineColor r="100" g="118" b="128" />
-            <font name="Segoe UI" size="9">
-              <color r="0" g="0" b="0" />
-            </font>
-          </style>
-          <bendpoint x="790" y="1340" />
-          <bendpoint x="790" y="1380" />
-          <bendpoint x="515" y="1380" />
-          <bendpoint x="515" y="1800" />
         </connection>
         <connection identifier="id-dc649f85ea90423fb91ebf0bf47b696c" relationshipRef="id-11a2cbc3195543268f2283554df988b8" xsi:type="Relationship" source="id-97e795c5a69d4f408deef64d3af6d0e0" target="id-c531cc0327c747fd846e0ff1d622d86d">
           <style lineWidth="2">
@@ -2002,18 +2032,16 @@
           <bendpoint x="1240" y="1120" />
           <bendpoint x="1240" y="1122" />
         </connection>
-        <connection identifier="id-aba601e400c944a7bc30c64f8d57d379" relationshipRef="id-86e291c728894d538501ca5f0defbcff" xsi:type="Relationship" source="id-3865c81c67924ef2804acfc211e29bcb" target="id-79522700b3474d06b2b7be0b5dbcefe6">
-          <style lineWidth="2">
+        <connection identifier="id-b7a3190882a75ecbbdc2b9ecd57e936f" relationshipRef="id-4d26973db595599a8377e51fea1a8ea0" xsi:type="Relationship" source="id-3865c81c67924ef2804acfc211e29bcb" target="id-ec4a83f52f88585891678ecd39d945b9">
+          <style>
             <lineColor r="100" g="118" b="128" />
-            <font name="Segoe UI" size="9">
+            <font name="Arial" size="12">
               <color r="0" g="0" b="0" />
             </font>
           </style>
-          <bendpoint x="540" y="1340" />
-          <bendpoint x="540" y="1350" />
-          <bendpoint x="1000" y="1350" />
-          <bendpoint x="1000" y="1680" />
-          <bendpoint x="1000" y="1680" />
+          <bendpoint x="422" y="1280" />
+          <bendpoint x="368" y="1280" />
+          <bendpoint x="368" y="1135" />
         </connection>
         <connection identifier="id-883b42123e5e48259466aead6a19eb9c" relationshipRef="id-f91052e3532343adb8cb14e4a05474be" xsi:type="Relationship" source="id-8008f6c394044fdea9643ae3811cce83" target="id-f0268966447c4841beab29c91d4ad497">
           <style lineWidth="2">
@@ -2084,9 +2112,9 @@
           </style>
           <bendpoint x="940" y="1203" />
           <bendpoint x="940" y="1205" />
-          <bendpoint x="1460" y="1205" />
-          <bendpoint x="1460" y="700" />
-          <bendpoint x="345" y="700" />
+          <bendpoint x="1536" y="1200" />
+          <bendpoint x="1536" y="672" />
+          <bendpoint x="348" y="672" />
           <bendpoint x="345" y="660" />
         </connection>
         <connection identifier="id-ece157adc0f44577a398cb06ae2fbdf1" relationshipRef="id-fdfae2992bef409cada0180f933a6e09" xsi:type="Relationship" source="id-8806fd5a1fd44c6786709761e12965a4" target="id-d9713c17f1c9440abcec5fc1d6e0c449">
@@ -2179,6 +2207,18 @@
           <bendpoint x="700" y="1860" />
           <bendpoint x="740" y="1860" />
         </connection>
+        <connection identifier="id-48241b747d324d9fa2513939eb2a6133" relationshipRef="id-2a885f1dbbaf5ac39ec828c1f905128a" xsi:type="Relationship" source="id-7b195bbac4ec4228bc77c0f360a755f1" target="id-97e795c5a69d4f408deef64d3af6d0e0">
+          <style lineWidth="2">
+            <lineColor r="100" g="118" b="128" />
+            <font name="Segoe UI" size="9">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="515" y="1800" />
+          <bendpoint x="515" y="1380" />
+          <bendpoint x="790" y="1380" />
+          <bendpoint x="790" y="1340" />
+        </connection>
         <connection identifier="id-c8cbd4435c0148ef8d4dec5b983703fd" relationshipRef="id-572b5383753245abbdd3f52fb5a9e4e4" xsi:type="Relationship" source="id-60fd291e0979444795b4115a9adb1ba9" target="id-4274f2cffee747e9aaab354da4c0f439">
           <style lineWidth="2">
             <lineColor r="100" g="118" b="128" />
@@ -2200,6 +2240,18 @@
           <bendpoint x="1090" y="1860" />
           <bendpoint x="1000" y="1860" />
         </connection>
+        <connection identifier="id-d5596174203245708093daaa07316f61" relationshipRef="id-76091acc371a5aee8010d40fbe74dc58" xsi:type="Relationship" source="id-60fd291e0979444795b4115a9adb1ba9" target="id-0d7580d0c6a3420c930328605a7306f1">
+          <style lineWidth="2">
+            <lineColor r="100" g="118" b="128" />
+            <font name="Segoe UI" size="9">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="1275" y="1800" />
+          <bendpoint x="1275" y="1395" />
+          <bendpoint x="1320" y="1395" />
+          <bendpoint x="1320" y="1340" />
+        </connection>
         <connection identifier="id-73153e7f46c14c86a99f87b837bd054d" relationshipRef="id-1b1256e60e514fc996c12abaec2dfe9f" xsi:type="Relationship" source="id-79522700b3474d06b2b7be0b5dbcefe6" target="id-b86345ba225a4289891e68d350d32cbf">
           <style lineWidth="2">
             <lineColor r="100" g="118" b="128" />
@@ -2209,6 +2261,18 @@
           </style>
           <bendpoint x="870" y="1740" />
           <bendpoint x="870" y="1800" />
+        </connection>
+        <connection identifier="id-aba601e400c944a7bc30c64f8d57d379" relationshipRef="id-835f012a8ce955549c9ebbdd830d9985" xsi:type="Relationship" source="id-79522700b3474d06b2b7be0b5dbcefe6" target="id-3865c81c67924ef2804acfc211e29bcb">
+          <style lineWidth="2">
+            <lineColor r="100" g="118" b="128" />
+            <font name="Segoe UI" size="9">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="540" y="1680" />
+          <bendpoint x="540" y="1344" />
+          <bendpoint x="540" y="1350" />
+          <bendpoint x="540" y="1340" />
         </connection>
         <connection identifier="id-774eabe4d889408199a43930b07ab177" relationshipRef="id-0e188bbceaa547f89145e330e49088c8" xsi:type="Relationship" source="id-4274f2cffee747e9aaab354da4c0f439" target="id-7b195bbac4ec4228bc77c0f360a755f1">
           <style lineWidth="2">
@@ -2241,15 +2305,17 @@
           <bendpoint x="870" y="1980" />
           <bendpoint x="870" y="1920" />
         </connection>
-        <connection identifier="id-9df7dde6e4ae4646a57bd1cab7516eaa" relationshipRef="id-5e03f431571b4962a66eef4fbd6e42bd" xsi:type="Relationship" source="id-e474e10f694b4a6eb6362d00ec44fea8" target="id-e21bdfb63f934874b721d7748ce89272">
+        <connection identifier="id-9df7dde6e4ae4646a57bd1cab7516eaa" relationshipRef="id-4106e0632aa75cca89375cbcabb7e84c" xsi:type="Relationship" source="id-e474e10f694b4a6eb6362d00ec44fea8" target="id-51d032b350704c359d387ac1cecf71f2">
           <style lineWidth="2">
             <lineColor r="100" g="118" b="128" />
             <font name="Segoe UI" size="9">
               <color r="0" g="0" b="0" />
             </font>
           </style>
-          <bendpoint x="1220" y="2360" />
-          <bendpoint x="1220" y="2300" />
+          <bendpoint x="1220" y="2362" />
+          <bendpoint x="1220" y="2298" />
+          <bendpoint x="998" y="2298" />
+          <bendpoint x="998" y="2240" />
         </connection>
         <connection identifier="id-e77e4a87a0ad4623a1a6cfaa7169401c" relationshipRef="id-22e95a705be04082bec0a2678624f5ab" xsi:type="Relationship" source="id-e21bdfb63f934874b721d7748ce89272" target="id-51d032b350704c359d387ac1cecf71f2">
           <style lineWidth="2">
@@ -2280,6 +2346,20 @@
           </style>
           <bendpoint x="740" y="2240" />
           <bendpoint x="700" y="2240" />
+        </connection>
+        <connection identifier="id-48967b3aa5e65938b665805ef5550f30" relationshipRef="id-1b452075da3a5b349e78c252d3646090" xsi:type="Relationship" source="id-ec4a83f52f88585891678ecd39d945b9" target="id-0d7580d0c6a3420c930328605a7306f1">
+          <style lineWidth="2">
+            <lineColor r="100" g="118" b="128" />
+            <font name="Arial" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="84" y="1128" />
+          <bendpoint x="84" y="1332" />
+          <bendpoint x="1452" y="1332" />
+          <bendpoint x="1452" y="1284" />
+          <bendpoint x="1452" y="1284" />
+          <bendpoint x="1452" y="1284" />
         </connection>
       </view>
       <view identifier="id-acbceaa03de641b99875d9267eac8a22" xsi:type="Diagram">
@@ -2686,6 +2766,15 @@
             </font>
           </style>
         </node>
+        <node identifier="id-b4d8e26c7c2a59929d2ce211efab3dec" elementRef="id-0eedac7c4ea55f5fbbc0a6c463bfc46f" xsi:type="Element" x="110" y="1100" w="240" h="70">
+          <style>
+            <fillColor r="181" g="234" b="255" a="100" />
+            <lineColor r="38" g="50" b="58" a="100" />
+            <font name="Arial" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+        </node>
         <connection identifier="id-8af42c6362674fafb4ccafde73d539dc" relationshipRef="id-e6c3675964c242d1ac1bf4f2ab72a376" xsi:type="Relationship" source="id-8c9b5f689c754ed2a8c541cd1592143a" target="id-d5f9371dbb154f0a9d98746d16d70708">
           <style lineWidth="2">
             <lineColor r="64" g="73" b="79" />
@@ -2841,18 +2930,6 @@
           <bendpoint x="1190" y="1296" />
           <bendpoint x="920" y="1296" />
         </connection>
-        <connection identifier="id-1bf662a852014af581ddc590cea3cf1c" relationshipRef="id-9012977e814542d8b5c23f4e6156854c" xsi:type="Relationship" source="id-07017ece2e994688a315154097a598ed" target="id-8c4f5df07b29491fa15d74f584c99a34">
-          <style lineWidth="2">
-            <lineColor r="100" g="118" b="128" />
-            <font name="Segoe UI" size="9">
-              <color r="0" g="0" b="0" />
-            </font>
-          </style>
-          <bendpoint x="1320" y="1340" />
-          <bendpoint x="1320" y="1395" />
-          <bendpoint x="1275" y="1395" />
-          <bendpoint x="1275" y="1800" />
-        </connection>
         <connection identifier="id-fd25b10cf23640c5b54b212138561592" relationshipRef="id-80638901ab754ea9abc168e00889628f" xsi:type="Relationship" source="id-07017ece2e994688a315154097a598ed" target="id-cae614f51e0341e082bb61fb3ce2253a">
           <style lineWidth="2">
             <lineColor r="100" g="118" b="128" />
@@ -2920,10 +2997,12 @@
               <color r="0" g="0" b="0" />
             </font>
           </style>
-          <bendpoint x="706" y="1220" />
-          <bendpoint x="706" y="1105" />
-          <bendpoint x="230" y="1105" />
-          <bendpoint x="230" y="1070" />
+          <bendpoint x="706" y="1222" />
+          <bendpoint x="706" y="1115" />
+          <bendpoint x="370" y="1115" />
+          <bendpoint x="370" y="1090" />
+          <bendpoint x="326" y="1090" />
+          <bendpoint x="326" y="1068" />
         </connection>
         <connection identifier="id-3ecf5b36aadf45bda45d00c924031a99" relationshipRef="id-4984f377992d4184b3a109b2eb1806e3" xsi:type="Relationship" source="id-ca4008af99e1470996ab7a435bb66806" target="id-0edd207aa81248c3a1104f58448a2ad6">
           <style lineWidth="2">
@@ -2946,18 +3025,6 @@
           </style>
           <bendpoint x="920" y="1264" />
           <bendpoint x="1190" y="1264" />
-        </connection>
-        <connection identifier="id-f4bc1e3d13d8456abc9f3dfa6ed2d15c" relationshipRef="id-8ab42c827eff47be987edb76f3a01e02" xsi:type="Relationship" source="id-ca4008af99e1470996ab7a435bb66806" target="id-c4da12ef6db2481896a7fcedcf73cb4b">
-          <style lineWidth="2">
-            <lineColor r="100" g="118" b="128" />
-            <font name="Segoe UI" size="9">
-              <color r="0" g="0" b="0" />
-            </font>
-          </style>
-          <bendpoint x="790" y="1340" />
-          <bendpoint x="790" y="1380" />
-          <bendpoint x="515" y="1380" />
-          <bendpoint x="515" y="1800" />
         </connection>
         <connection identifier="id-48c8e90741da4a46914e7be7bc50df2e" relationshipRef="id-11a2cbc3195543268f2283554df988b8" xsi:type="Relationship" source="id-ca4008af99e1470996ab7a435bb66806" target="id-cae614f51e0341e082bb61fb3ce2253a">
           <style lineWidth="2">
@@ -2984,18 +3051,16 @@
           <bendpoint x="1240" y="1120" />
           <bendpoint x="1240" y="1122" />
         </connection>
-        <connection identifier="id-2de41b2c99ca416ca9e4a5099ad14c6d" relationshipRef="id-86e291c728894d538501ca5f0defbcff" xsi:type="Relationship" source="id-72d734a1c7f840d2bae632797698b779" target="id-a2b1c94e697f4bb3bf0f937a33fd2fa1">
-          <style lineWidth="2">
+        <connection identifier="id-c6ae8d6284725385a45b5ec6daf55b5d" relationshipRef="id-4d26973db595599a8377e51fea1a8ea0" xsi:type="Relationship" source="id-72d734a1c7f840d2bae632797698b779" target="id-b4d8e26c7c2a59929d2ce211efab3dec">
+          <style>
             <lineColor r="100" g="118" b="128" />
-            <font name="Segoe UI" size="9">
+            <font name="Arial" size="12">
               <color r="0" g="0" b="0" />
             </font>
           </style>
-          <bendpoint x="540" y="1340" />
-          <bendpoint x="540" y="1350" />
-          <bendpoint x="1000" y="1350" />
-          <bendpoint x="1000" y="1680" />
-          <bendpoint x="1000" y="1680" />
+          <bendpoint x="422" y="1280" />
+          <bendpoint x="368" y="1280" />
+          <bendpoint x="368" y="1135" />
         </connection>
         <connection identifier="id-10060cabf0354467ac683f13058bf4d9" relationshipRef="id-f91052e3532343adb8cb14e4a05474be" xsi:type="Relationship" source="id-e8909378d3e043ed8a8dd4ca150102bd" target="id-f6b4876c24034491bce4ef1a882ffc54">
           <style lineWidth="2">
@@ -3089,12 +3154,10 @@
               <color r="0" g="0" b="0" />
             </font>
           </style>
-          <bendpoint x="1112" y="1070" />
-          <bendpoint x="1112" y="1075" />
-          <bendpoint x="1450" y="1075" />
-          <bendpoint x="1450" y="500" />
-          <bendpoint x="1183" y="500" />
-          <bendpoint x="1183" y="440" />
+          <bendpoint x="1040" y="949" />
+          <bendpoint x="1040" y="499" />
+          <bendpoint x="1102" y="499" />
+          <bendpoint x="1102" y="439" />
         </connection>
         <connection identifier="id-8beec74a19404feaa0ce8bcfac374163" relationshipRef="id-822bee671e994b1baae837d7ee92ded4" xsi:type="Relationship" source="id-1faa3122172742c2a5d8005293a78552" target="id-4e45cfbeecd446abb12cbdec22614257">
           <style lineWidth="2">
@@ -3174,6 +3237,18 @@
           <bendpoint x="700" y="1860" />
           <bendpoint x="740" y="1860" />
         </connection>
+        <connection identifier="id-f4bc1e3d13d8456abc9f3dfa6ed2d15c" relationshipRef="id-2a885f1dbbaf5ac39ec828c1f905128a" xsi:type="Relationship" source="id-c4da12ef6db2481896a7fcedcf73cb4b" target="id-ca4008af99e1470996ab7a435bb66806">
+          <style lineWidth="2">
+            <lineColor r="100" g="118" b="128" />
+            <font name="Segoe UI" size="9">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="515" y="1800" />
+          <bendpoint x="515" y="1380" />
+          <bendpoint x="790" y="1380" />
+          <bendpoint x="790" y="1340" />
+        </connection>
         <connection identifier="id-878839d6ea624f3ca6295e82b0a7af9e" relationshipRef="id-572b5383753245abbdd3f52fb5a9e4e4" xsi:type="Relationship" source="id-8c4f5df07b29491fa15d74f584c99a34" target="id-c0a33e156a2f4914a32c7bc7d6ee3434">
           <style lineWidth="2">
             <lineColor r="100" g="118" b="128" />
@@ -3195,6 +3270,18 @@
           <bendpoint x="1090" y="1860" />
           <bendpoint x="1000" y="1860" />
         </connection>
+        <connection identifier="id-1bf662a852014af581ddc590cea3cf1c" relationshipRef="id-76091acc371a5aee8010d40fbe74dc58" xsi:type="Relationship" source="id-8c4f5df07b29491fa15d74f584c99a34" target="id-07017ece2e994688a315154097a598ed">
+          <style lineWidth="2">
+            <lineColor r="100" g="118" b="128" />
+            <font name="Segoe UI" size="9">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="1275" y="1800" />
+          <bendpoint x="1275" y="1395" />
+          <bendpoint x="1320" y="1395" />
+          <bendpoint x="1320" y="1340" />
+        </connection>
         <connection identifier="id-a772e10e9477473fa656218e715bc0f6" relationshipRef="id-1b1256e60e514fc996c12abaec2dfe9f" xsi:type="Relationship" source="id-a2b1c94e697f4bb3bf0f937a33fd2fa1" target="id-bb07fbba931348c096efb70f3f500563">
           <style lineWidth="2">
             <lineColor r="100" g="118" b="128" />
@@ -3204,6 +3291,18 @@
           </style>
           <bendpoint x="870" y="1740" />
           <bendpoint x="870" y="1800" />
+        </connection>
+        <connection identifier="id-2de41b2c99ca416ca9e4a5099ad14c6d" relationshipRef="id-835f012a8ce955549c9ebbdd830d9985" xsi:type="Relationship" source="id-a2b1c94e697f4bb3bf0f937a33fd2fa1" target="id-72d734a1c7f840d2bae632797698b779">
+          <style lineWidth="2">
+            <lineColor r="100" g="118" b="128" />
+            <font name="Segoe UI" size="9">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="540" y="1680" />
+          <bendpoint x="540" y="1356" />
+          <bendpoint x="540" y="1350" />
+          <bendpoint x="540" y="1340" />
         </connection>
         <connection identifier="id-646e60e065334ae9ac377fd33c42179a" relationshipRef="id-0e188bbceaa547f89145e330e49088c8" xsi:type="Relationship" source="id-c0a33e156a2f4914a32c7bc7d6ee3434" target="id-c4da12ef6db2481896a7fcedcf73cb4b">
           <style lineWidth="2">
@@ -3236,15 +3335,17 @@
           <bendpoint x="870" y="1980" />
           <bendpoint x="870" y="1920" />
         </connection>
-        <connection identifier="id-96a9024063954ed7b819a45a1953c4ae" relationshipRef="id-5e03f431571b4962a66eef4fbd6e42bd" xsi:type="Relationship" source="id-f3bbdd1cffac4c0c92bc97fcf45d73c3" target="id-8041c5133e744cc8809df1ce1aaff974">
+        <connection identifier="id-96a9024063954ed7b819a45a1953c4ae" relationshipRef="id-4106e0632aa75cca89375cbcabb7e84c" xsi:type="Relationship" source="id-f3bbdd1cffac4c0c92bc97fcf45d73c3" target="id-64d3f469dc0047189468258ae2a7c79b">
           <style lineWidth="2">
             <lineColor r="100" g="118" b="128" />
             <font name="Segoe UI" size="9">
               <color r="0" g="0" b="0" />
             </font>
           </style>
-          <bendpoint x="1220" y="2360" />
-          <bendpoint x="1220" y="2300" />
+          <bendpoint x="1220" y="2362" />
+          <bendpoint x="1220" y="2298" />
+          <bendpoint x="998" y="2298" />
+          <bendpoint x="998" y="2240" />
         </connection>
         <connection identifier="id-3ebff5489c3e4ec9a491a56dde4b5508" relationshipRef="id-22e95a705be04082bec0a2678624f5ab" xsi:type="Relationship" source="id-8041c5133e744cc8809df1ce1aaff974" target="id-64d3f469dc0047189468258ae2a7c79b">
           <style lineWidth="2">
@@ -3275,6 +3376,19 @@
           </style>
           <bendpoint x="740" y="2240" />
           <bendpoint x="700" y="2240" />
+        </connection>
+        <connection identifier="id-0a77cffda6745a3d84a6e982a226d2cb" relationshipRef="id-1b452075da3a5b349e78c252d3646090" xsi:type="Relationship" source="id-b4d8e26c7c2a59929d2ce211efab3dec" target="id-07017ece2e994688a315154097a598ed">
+          <style lineWidth="2">
+            <lineColor r="100" g="118" b="128" />
+            <font name="Arial" size="12">
+              <color r="0" g="0" b="0" />
+            </font>
+          </style>
+          <bendpoint x="84" y="1128" />
+          <bendpoint x="84" y="1332" />
+          <bendpoint x="1452" y="1332" />
+          <bendpoint x="1452" y="1284" />
+          <bendpoint x="1452" y="1284" />
         </connection>
       </view>
     </diagrams>
